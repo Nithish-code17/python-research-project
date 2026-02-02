@@ -1,20 +1,21 @@
 # Mini Python Research Project — Contact Manager App
 
-This is a mini Python project created for Dyizan Academic Internship (Research Assignment).
+This is a mini Python project created for **Dyizan Academic Internship (Research Assignment)**.
 
-## ✅ About the Project
-This Contact Manager App is a menu-based command line application that helps users:
-- Add new contacts
-- View all contacts
+## ✅ Project Overview
+This Contact Manager App helps the user to:
+- Add contacts
+- View contacts
 - Search contacts
 - Update contact details
 - Delete contacts
 
-All contacts are stored in a JSON file to keep the data safe even after closing the program.
+All contacts are stored in **contacts.json** for saving data permanently.
 
 ## 🛠️ Technologies Used
 - Python
 - JSON File Handling
+- VS Code
 
 ## ▶️ How to Run
 ```bash
