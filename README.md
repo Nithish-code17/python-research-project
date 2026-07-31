@@ -10,8 +10,7 @@ This Contact Manager App helps the user to:
 - Update contact details
 - Delete contacts
 
-All contacts are stored in **contacts.json** for saving data permanently.
-
+All contacts are stored in **contacts.json** for saving data permanen
 ## 🛠️ Technologies Used
 - Python
 - JSON File Handling
