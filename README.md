@@ -1,6 +1,6 @@
 # Mini Python Research Project — Contact Manager App
 
-This is a mini Python project created for **Dyizan Academic Internship (Research Assignment)**.
+This is a mini Python project created for **Dyizan Academic Intearch Assignment)**.
 
 ## ✅ Project Overview
 This Contact Manager App helps the user to:
