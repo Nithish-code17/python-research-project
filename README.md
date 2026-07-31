@@ -11,8 +11,7 @@ This Contact Manager App helps the user to:
 - Delete contacts
 
 All contacts are stored in **contacts.json** for saving data permanen
-## 🛠️ Technologies Used
-- Py
+## 🛠️ Technologies Us
 - JSON File Handling
 - VS Code
 
