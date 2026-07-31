@@ -7,7 +7,7 @@ This Contact Manager App helps the user to:
 - Add contacts
 - View contacts
 - Search contacts
-- Update contact details
+- Update contact de
 - Delete contacts
 
 All contacts are stored in **contacts.json** for saving data permanen
