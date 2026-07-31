@@ -2,16 +2,6 @@
 
 This is a mini Python project created for **Dyizan Academic Intearch As.
 
-## ✅ Project Overview
-This Contact Manager App helps the user to:
-- Add contacts
-- View contacts
-- Search contacts
-- Update 
-- Delete co
-
-All contacts are stored in **contacts.json** for saving data permanen
-## 🛠️ Technologies Us
 - JSON File Handling
 - VS Code
 
