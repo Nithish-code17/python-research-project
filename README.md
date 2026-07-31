@@ -12,7 +12,7 @@ This Contact Manager App helps the user to:
 
 All contacts are stored in **contacts.json** for saving data permanen
 ## 🛠️ Technologies Used
-- Python
+- Py
 - JSON File Handling
 - VS Code
 
